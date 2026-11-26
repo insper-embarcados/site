@@ -6,7 +6,7 @@ Para ser aprovado na disciplina é preciso ter sido aprovado nessa avaliação.
 - Serão duas chances: uma durante a AF e outra durante a AS.
 :::
 
-Pense nessa avaliação como um laboratório prático, onde terão que aplicar o que aprenderam para resolver um problema. Na avaliação prática individual do módulo 2 vocês precisarão solucionar um problema que contará com desafios de RTOS:
+Pense nessa avaliação como um laboratório prático, onde terão que aplicar o que aprenderam para resolver um problema. Na avaliação prática individual do módulo 2 vocês precisarão solucionar um problema que contará com desafios de RTOS, podendo cair:
 
 - Interrupção 
 - Tasks
@@ -19,8 +19,12 @@ Pense nessa avaliação como um laboratório prático, onde terão que aplicar o
 
 E também com:
 
+- GPIO
+- TIMER
+- Interrupção
 - PWM
 - Entrada analógica
+
 
 ## Teste no hardware
 
