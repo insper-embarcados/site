@@ -26,10 +26,12 @@ E também com:
 ::: box-green 
 Já venham para a prova com um a placa montada. A prova pode usar:
 
-- 3 botões
-- 3 Leds
-- Um analógico
-- Um led PWM
+- 1x LED RGB
+- 3x botões
+- ~~3x Leds~~ (aj)
+- 1x analógico
+- PWM
+- UART
 :::
 
 O problema deverá ser testado no hardware e validado por alguém da equipe **durante a realização da prova**. Não validaremos entregas realizadas após a prova. 
