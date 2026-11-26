@@ -12,6 +12,7 @@ Pense nessa avaliação como um laboratório prático, onde terão que aplicar o
 - Tasks
 - Filas
 - Semáforos
+- Mutex
 - Timeout
 - Seguir um diagrama de blocos (diagrama -> código)
 - Qualidade de código
@@ -28,7 +29,7 @@ Já venham para a prova com um a placa montada. A prova pode usar:
 
 - 1x LED RGB
 - 3x botões
-- ~~3x Leds~~ (aj)
+- 3x Leds 
 - 1x analógico
 - PWM
 - UART
